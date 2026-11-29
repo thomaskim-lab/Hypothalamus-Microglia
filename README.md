@@ -1,25 +1,27 @@
 # Hypothalamus Microglia
 
-Analysis and visualization code for the Kim Lab's study of hypothalamic microglia. The first workflow plots the adult cortical and hypothalamic microglia in a shared, precomputed UMAP embedding.
+Computational workflows for the Kim Lab study of regional, developmental and disease-associated microglial states in the hypothalamus.
 
-## Run the example
+## Workflows
 
-From the repository root, run the following with R (tested with R 4.4.0, using only base packages).
+| Analysis | Code | Starting point |
+| --- | --- | --- |
+| Adult regional, knockout, aging and mouse AD-model figures; developmental figures and Tables S1–S7 | [Main figures and tables](workflows/main_figures/scripts) | Scored or annotated objects and derived RNA tables |
+| Regional sensitivity analyses, developmental library profiles and within-state knockout comparisons | [Mouse sensitivity analyses](workflows/mouse_sensitivity/scripts) | Targeted expression and archived comparisons |
+| STAT1/IRF1 tanycyte analysis | [Tanycyte analysis](workflows/tanycytes/scripts) | Adult knockout parent Seurat object |
+| Visium and embryonic Stereo-seq regional analysis and panels | [Spatial analysis](workflows/spatial/scripts) | Processed expression, coordinates and anatomy tables |
+| Baseline adult WT circumventricular-organ microglia | [CVO comparison](workflows/cvo/scripts) | Public GSE337965 and the adult mouse regional comparison |
+| Paired human hypothalamus–cortex comparison | [Human regional comparison](workflows/human_regional/scripts) | Selected WHB-10Xv3 nuclei and frozen ortholog mappings |
+| Human hypothalamic Alzheimer's disease comparison | [Human AD comparison](workflows/human_ad/scripts) | Selected GSE342635 nuclei and fixed program definitions |
+
+See the [workflow guide](docs/workflows.md) for run order, dependencies, expected inputs and the relationship between the available code and the manuscript Methods. This repository contains scripts and selected analysis definitions. The input datasets are supplied separately.
+
+## Quick start
+
+This base R example plots an existing embedding from synthetic coordinates. Run it from the repository root.
 
 ```sh
 Rscript scripts/plot_regional_umap.R examples/synthetic_regional_umap.csv results/regional_umap.pdf
 ```
 
-The example contains invented coordinates for testing the plotting workflow. Each panel highlights one region against the same gray background of all cells. Both panels use the same limits and equal coordinate scaling.
-
-## Use your own coordinates
-
-Replace the example path with a CSV or gzipped CSV containing one row per cell and the columns below. The script uses the supplied coordinates directly and exports the full extent of the embedding.
-
-| Column | Accepted values |
-| --- | --- |
-| `region` | `Cortex` or `Hypothalamus`, with at least one row for each |
-| `UMAP_1` | Finite numeric coordinate on the first axis |
-| `UMAP_2` | Finite numeric coordinate on the second axis |
-
-Additional columns are ignored. Study coordinates and upstream analysis are outside this starter's scope.
+To use your own CSV or gzipped CSV, supply finite numeric columns `UMAP_1` and `UMAP_2` and a `region` column containing `Cortex` and `Hypothalamus`. The panels use common limits and equal coordinate scaling and highlight each region against the shared background.

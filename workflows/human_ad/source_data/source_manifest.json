@@ -1,0 +1,13 @@
+{
+  "GEO": "GSE342635",
+  "release_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE342nnn/GSE342635/suppl/GSE342635_HypoAD.h5ad",
+  "release_size_bytes": 51107823722,
+  "release_last_modified": "2026-08-03 21:53:25 GMT",
+  "repository": "https://github.com/Webb-Laboratory/HypoAD",
+  "repository_tree_sha": "f896e9adf8d55f36d31c69840e9ad80730a04e4c",
+  "retrieved_date": "2026-11-07",
+  "preprint_full_text": "https://www.biorxiv.org/content/10.1101/2025.10.08.681270v1.full",
+  "MSigDB_card": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_MTORC1_SIGNALING.html",
+  "note": "Only source byte ranges were retrieved; full release checksum was not computed. Frozen fixed-panel counts and extracted metadata suffice to reproduce the focused analysis.",
+  "mouse_efflux_caveat": "The existing mouse legacy component score includes Acsl1 with Abca1/Abcg1. Do not equate it with the present two-transporter human efflux score. Compare individual mouse Abca1/Abcg1 genes, with Acsl1 separate."
+}

@@ -1,0 +1,78 @@
+{
+  "Sensing": [
+    "GPR65",
+    "CSF2RA",
+    "LAT2",
+    "BCL2A1",
+    "TSPO"
+  ],
+  "Maturation": [
+    "P2RY12",
+    "P2RY13",
+    "TMEM119",
+    "SALL1"
+  ],
+  "Lipid uptake/synthesis": [
+    "LPL",
+    "FABP5",
+    "SREBF2"
+  ],
+  "Efflux": [
+    "ABCA1",
+    "ABCG1"
+  ],
+  "Core microglial identity": [
+    "CSF1R",
+    "TYROBP",
+    "AIF1",
+    "HEXB",
+    "CX3CR1",
+    "IRF8"
+  ],
+  "BAM/PVM": [
+    "MRC1",
+    "LYVE1",
+    "CD163",
+    "F13A1",
+    "PF4",
+    "FOLR2"
+  ],
+  "DAM-associated": [
+    "TREM2",
+    "TYROBP",
+    "APOE",
+    "LPL",
+    "CST7",
+    "CLEC7A",
+    "ITGAX",
+    "GPNMB",
+    "SPP1",
+    "CD9",
+    "LGALS3",
+    "CTSB"
+  ],
+  "Interferon": [
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "ISG15",
+    "RSAD2",
+    "IRF7",
+    "OAS1",
+    "OAS2",
+    "STAT1",
+    "USP18",
+    "MX1",
+    "CXCL10"
+  ],
+  "MHC-II": [
+    "HLA-DRA",
+    "HLA-DRB1",
+    "HLA-DPA1",
+    "HLA-DPB1",
+    "HLA-DQA1",
+    "HLA-DQB1",
+    "CD74",
+    "CIITA"
+  ]
+}
